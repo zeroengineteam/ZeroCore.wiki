@@ -1,5 +1,6 @@
 ```
 Date: September 20, 2018
+Lots of changes.
 Zero has moved to GitHub!
 ```
 ```
